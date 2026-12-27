@@ -79,14 +79,6 @@ I am a third-year Ph.D. candidate at Intelligent Information Retrieval Lab ([IIR
 
   Links: [Paper](https://doi.org/10.1145/3726302.3729972)
 
-- **CHOP: Mobile Operating Assistant with Constrained High-frequency Optimized Subtask Planning**
-
-  **Yuqi Zhou**, Shuai Wang, Sunhao Dai, Qinglin Jia, Zhaocheng Du, Zhenhua Dong, Jun Xu
-
-  **arXiv 2025**
-
-  Links: [Paper](https://arxiv.org/abs/2503.03743)
-
 - **GUI Agents with Foundation Models: A Comprehensive Survey**
 
   Shuai Wang, Weiwen Liu, Jingxuan Chen, **Yuqi Zhou**, Weinan Gan, Xingshan Zeng, Yuhan Che, Shuai Yu, Xinlong Hao, Kun Shao, Bin Wang, Chuhan Wu, Yasheng Wang, Ruiming Tang, Jianye Hao
